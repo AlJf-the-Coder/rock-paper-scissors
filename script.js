@@ -10,3 +10,8 @@ function getComputerChoice(){
         return "scissors";
     }
 }
+
+function getHumanChoice(){
+    const choice = prompt("Enter your move: ");
+    return choice;
+}
