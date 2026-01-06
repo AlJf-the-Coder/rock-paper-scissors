@@ -20,8 +20,8 @@ function getHumanChoice(){
 function playGame(){
     function playRound(humanChoice, computerChoice){
         humanChoice = humanChoice.toLowerCase();
-        console.log("You chose ", humanChoice);
-        console.log("Computer chose ", computerChoice);
+        console.log("You chose", humanChoice);
+        console.log("Computer chose", computerChoice);
 
         // User wins
         if ((humanChoice == "rock" && computerChoice == "scissors")
@@ -50,13 +50,13 @@ function playGame(){
     }
 
     if (humanScore > computerScore){
-        console.log("You won!");
+        console.log("You won against the computer!");
     }
     else if (humanScore < computerScore){
-        console.log("You lost!");
+        console.log("You lost against the computer!");
     } 
     else {
-        console.log("It's a draw");
+        console.log("It's a draw with the computer!");
     }
     console.log(`Final Score: ${humanScore} - ${computerScore}`)
 }
