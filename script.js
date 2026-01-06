@@ -45,7 +45,8 @@ function playGame(){
     let humanScore = 0;
 
     // Play 5 rounds
-    for (let i = 0; i < 5; i++){
+    for (let round = 0; round < 5; round++){
+        console.log("Round", round)
         playRound(getHumanChoice(), getComputerChoice());
     }
 
