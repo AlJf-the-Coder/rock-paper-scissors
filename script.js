@@ -1,3 +1,6 @@
+let computerScore = 0;
+let humanScore = 0;
+
 function getComputerChoice(){
     const randomNum = Math.random();
     if (randomNum < 0.33){
