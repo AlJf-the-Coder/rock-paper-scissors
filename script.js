@@ -51,7 +51,10 @@ function playRound(humanChoice, computerChoice){
 function displayResult(){
     console.log("Round", round)
 
-    if (round < 5) return;
+    if (round < 5){
+        round++;
+        return;
+    }
 
     if (humanScore > computerScore){
         console.log("You won against the computer!");
