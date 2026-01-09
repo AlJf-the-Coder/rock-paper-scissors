@@ -1,3 +1,12 @@
+let buttons = document.querySelectorAll("button");
+
+for (const btn of buttons){
+    btn.addEventListener('click', function(){
+        let humanChoice = btn.id;
+        playRound(humanChoice, getComputerChoice());
+        displayResult();
+    })
+}
 let computerScore = 0;
 let humanScore = 0;
 let round = 1;
