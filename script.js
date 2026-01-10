@@ -50,6 +50,7 @@ function playRound(humanChoice, computerChoice){
     else {
         result.innerText += "It's a draw!\n";
     }
+    result.innerText += "\n";
     round++;
 }
 
