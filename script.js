@@ -3,6 +3,7 @@ let humanScore = 0;
 let round = 1;
 
 let buttons = document.querySelectorAll("button");
+let result = document.querySelector("#result");
 
 for (const btn of buttons){
     btn.addEventListener('click', function(){
@@ -27,27 +28,27 @@ function getComputerChoice(){
 }
 
 function playRound(humanChoice, computerChoice){
-    console.log("Round", round)
+    result.innerText += `Round ${round}\n`
     humanChoice = humanChoice.toLowerCase();
-    console.log("You chose", humanChoice);
-    console.log("Computer chose", computerChoice);
+    result.innerText += `You chose ${humanChoice}\n`;
+    result.innerText += `Computer chose ${computerChoice}\n`;
 
     // User wins
     if ((humanChoice == "rock" && computerChoice == "scissors")
     || (humanChoice == "scissors" && computerChoice == "paper")
     || (humanChoice == "paper" && computerChoice == "rock")){
-        console.log("You win!");
+        result.innerText += "You win!\n";
         humanScore++;
     }
     // Computer wins
     else if ((humanChoice == "rock" && computerChoice == "paper")
     || (humanChoice == "scissors" && computerChoice == "rock")
     || (humanChoice == "paper" && computerChoice == "scissors")){
-        console.log("You lose!");
+        result.innerText += "You lose!\n";
         computerScore++;
     }
     else {
-        console.log("It's a draw!");
+        result.innerText += "It's a draw!\n";
     }
     round++;
 }
@@ -58,13 +59,13 @@ function displayEndResult(){
     }
 
     if (humanScore > computerScore){
-        console.log("You won against the computer!");
+        result.innerText += "You won against the computer!\n";
     }
     else if (humanScore < computerScore){
-        console.log("You lost against the computer!");
+        result.innerText += "You lost against the computer!\n";
     } 
     else {
-        console.log("It's a draw with the computer!");
+        result.innerText += "It's a draw with the computer!\n";
     }
-    console.log(`Final Score: ${humanScore} - ${computerScore}`)
+    result.innerText += `Final Score: ${humanScore} - ${computerScore}`;
 }
