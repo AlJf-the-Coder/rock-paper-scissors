@@ -1,3 +1,7 @@
+let computerScore = 0;
+let humanScore = 0;
+let round = 1;
+
 let buttons = document.querySelectorAll("button");
 
 for (const btn of buttons){
@@ -7,9 +11,6 @@ for (const btn of buttons){
         displayResult();
     })
 }
-let computerScore = 0;
-let humanScore = 0;
-let round = 1;
 
 function getComputerChoice(){
     const randomNum = Math.random();
@@ -25,6 +26,7 @@ function getComputerChoice(){
 }
 
 function playRound(humanChoice, computerChoice){
+    console.log("Round", round)
     humanChoice = humanChoice.toLowerCase();
     console.log("You chose", humanChoice);
     console.log("Computer chose", computerChoice);
@@ -46,13 +48,11 @@ function playRound(humanChoice, computerChoice){
     else {
         console.log("It's a draw!");
     }
+    round++;
 }
 
 function displayResult(){
-    console.log("Round", round)
-
-    if (round < 5){
-        round++;
+    if (round <= 5){
         return;
     }
 
