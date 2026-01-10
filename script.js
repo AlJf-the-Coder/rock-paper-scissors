@@ -6,9 +6,10 @@ let buttons = document.querySelectorAll("button");
 
 for (const btn of buttons){
     btn.addEventListener('click', function(){
+        if (round > 5) return;
         let humanChoice = btn.id;
         playRound(humanChoice, getComputerChoice());
-        displayResult();
+        displayEndResult();
     })
 }
 
@@ -51,7 +52,7 @@ function playRound(humanChoice, computerChoice){
     round++;
 }
 
-function displayResult(){
+function displayEndResult(){
     if (round <= 5){
         return;
     }
